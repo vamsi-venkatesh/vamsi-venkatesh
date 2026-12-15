@@ -1,19 +1,24 @@
-### Vamsi Venkatesh
+# Vamsi Venkatesh
 
-AI product engineer in Magdeburg, Germany. I design, build and run AI products end to end: the product, the agents, the servers and the tests that prove it works.
+**Applied AI & Product Engineer** · Magdeburg, Germany · Open to remote and on-site roles
 
-**Products**
+I build and run AI products in Python and TypeScript. My work spans data pipelines, agent orchestration, evaluation and the interfaces people use to review decisions.
 
-- **[VVDex Platform](https://vvdexops.com/)** · Test AI models and agents on real work. A sealed sandbox, hidden tests, and a signed receipt for every run.
-- **[Conxto](https://conxto.com/)** · AI job search. Reads live postings against your résumé, checks every requirement and prepares the application.
-- **[VVDex Engine](https://lab.vvdexops.com/)** · Describe a business process in plain words; it becomes an agent service that runs by your rules.
-- **[UnboundPDF](https://unboundpdf.com/)** · 54 PDF tools that run in the browser. The file never leaves the tab.
-- **[Conxfolio](https://conxfolio.com/)** · Résumé, ATS review, cover letter and portfolio website, sharing one résumé. Free.
-- **[Forecasting](https://lab.vvdexops.com/forecast/)** · Forecasts that show every step: models race on the past, ranges must pass a test, a person approves.
-- **[VVDex Trading](https://trading.vvdexops.com/)** · Market research with a hash-chained record of every dated call. Paper only.
+[Portfolio](https://vamsivenkatesh.com/) · [LinkedIn](https://www.linkedin.com/in/vamsivenkatesh) · [Email](mailto:vamsi@vamsivenkatesh.com)
 
-**Client work** · [FarmQuick](https://farmquick.in/) ordering site and buyer-finding agent · [PitchRadar](https://github.com/vamsi-venkatesh/pitchradar) event intelligence for a food vendor
+## Engineering work you can inspect
 
-**Open source and design** · [The Board](https://github.com/vamsi-venkatesh/portfolio-board) (source of vamsivenkatesh.com) · [Portfolio designs](https://vamsi-venkatesh.github.io/portfolio-designs/) · [Eval Hub](https://github.com/vamsi-venkatesh/evalhub) · [VVDex Dots UI](https://github.com/vamsi-venkatesh/vvdex-dots-ui) · [Label Studio SDK #824](https://github.com/HumanSignal/label-studio-sdk/pull/824)
+| Project | Engineering decision | Public evidence |
+| --- | --- | --- |
+| [Forge](https://vamsivenkatesh.com/work/forge/) | I separated the grading environment from the agent's workspace. When an agent could see the answers, I withdrew six passes. | [Run records and verification scripts](https://github.com/vamsi-venkatesh/vvdex-forge-proof) |
+| [Forecasting to Action](https://vamsivenkatesh.com/work/forecast/) | I track when inputs became available and compare models against a seasonal baseline. In an Odoo sandbox replay, I verified all 1,696 lines across 89 draft purchase orders. | [Research code and experiment records](https://github.com/vamsi-venkatesh/forecasting-to-action) |
+| [Conxto](https://vamsivenkatesh.com/work/conxto/) | I built a job application workflow with checkpoints, CV evidence checks and a handoff to the applicant when automation stops. | [Product walkthrough](https://github.com/vamsi-venkatesh/conxto) |
+| [FarmQuick](https://vamsivenkatesh.com/work/farmquick/) | I connected WhatsApp ordering to a wholesaler's prices, inventory and dispatch workflow. Code checks quoted prices against current records before a reply goes out. | [Buyer Radar lead discovery](https://github.com/vamsi-venkatesh/buyer-radar) |
+| [UnboundPDF](https://vamsivenkatesh.com/work/unboundpdf/) | I moved document processing into the browser and built a check for text left behind after redaction. | [Selected source and privacy model](https://github.com/vamsi-venkatesh/unboundpdf) |
+| [Conxfolio](https://vamsivenkatesh.com/work/conxfolio/) | I used one structured résumé to keep PDF, Word, cover letter and portfolio outputs in sync. | [Product showcase](https://github.com/vamsi-venkatesh/conxfolio-showcase) |
 
-[vamsivenkatesh.com](https://vamsivenkatesh.com/) · [LinkedIn](https://www.linkedin.com/in/vamsivenkatesh) · vamsi@vamsivenkatesh.com
+## More work
+
+[Eval Hub](https://github.com/vamsi-venkatesh/evalhub) · [PitchRadar](https://github.com/vamsi-venkatesh/pitchradar) · [VVDex Engine](https://lab.vvdexops.com/) · [Trading research](https://trading.vvdexops.com/) · [Label Studio SDK contribution](https://github.com/HumanSignal/label-studio-sdk/pull/824)
+
+[Earlier portfolio design](https://github.com/vamsi-venkatesh/portfolio-board) · [Design experiments](https://vamsi-venkatesh.github.io/portfolio-designs/) · [VVDex Dots UI](https://github.com/vamsi-venkatesh/vvdex-dots-ui)
